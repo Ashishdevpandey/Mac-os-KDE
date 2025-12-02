@@ -1,4 +1,4 @@
-# 🍎 macOS Theme Installer for KDE Plasma
+# macOS Theme Installer for KDE Plasma
 
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![KDE Plasma](https://img.shields.io/badge/KDE_Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
